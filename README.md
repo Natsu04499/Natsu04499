@@ -1,13 +1,11 @@
 <h1 align="center">Hi 👋, I'm Rayan</h1>
-<h3 align="center">Passionate about XR technology (AR/VR)</h3>
+<h3 align="center">Passionate about XR technology (AR/VR) and Game Developement </h3>
 
 - 🔭 I’m currently working on **an educational VR project**
 
 - 🌱 I am deepening my knowledge in **C# and XR development**
 
-- 💬 Ask me about **XR**
-
-- 📫 How to reach me **natsu04499@gmail.com**
+- 💬 Ask me about **Game Dev**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
