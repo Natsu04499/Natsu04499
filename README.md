@@ -1,24 +1,42 @@
-<h1 align="center">Hi, I'm Rayan</h1>
-<h3 align="center">Passionate about XR technology (AR/VR) and Game Developement </h3>
+# Hi, I'm Rayan
 
-- 🔭 I’m currently working on **an educational VR project**
+### Unity / C# Developer – Games & VR Experiences
 
-- 🌱 I am deepening my knowledge in **C# and XR development**
+I build playable prototypes and develop gameplay, AI and interactions in Unity. My background in web development also helps me understand what surrounds a game: websites, databases and back-end services.
 
-- 💬 Ask me about **Game Dev**
+## 🎮 What I can do for you
 
-<h3 align="left">Languages and Tools (Game Dev) :</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/>
-</a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+- **Playable prototypes**: quickly test a mechanic or an idea
+- **Feature development**: AI, combat, inventory, puzzles, VR interactions
+- **Unity integration**: 3D assets, animations, sound and UI
 
-<h3 align="left">Languages and Tools (Web Dev) :</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-<a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
+## 🚀 Projects
 
-<h3 align="left">Languages and Tools (Software Dev) :</h3>
-<p align="left"> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-</p>
+| Project | Description | My role |
+|---|---|---|
+| [**RagnaBones**](https://github.com/d4nieru/ragnabones) | Isometric Viking action roguelike · Unity · *rework in progress* | Enemy AI (state machine), difficulty scaling, integration |
+| [**Backrooms VR**](https://github.com/d4nieru/backroomsvr) | Horror exploration game in virtual reality · Unity XR · *rework in progress* | Development and integration, one of two developers |
+| [**Don't Open The Door**](https://github.com/Natsu04499/Dont-Open-The-Door) | Narrative puzzle game inspired by Bluebeard · Unity · 2 months | Sole developer in a team of 5 |
+
+## 🛠️ Skills
+
+**Games & VR**
+
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Web**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML / CSS](https://img.shields.io/badge/HTML_/_CSS-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+## 📫 Get in touch
+
+Working on a game, a VR experience or interactive training? Let's talk.
+
+📍 France · 🗣️ French, English
